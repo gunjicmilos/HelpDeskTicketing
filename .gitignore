@@ -3,3 +3,19 @@ obj/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/
+
+# Rider / IntelliJ IDEA
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
